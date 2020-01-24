@@ -1,1 +1,0 @@
-* ID-Updater OSX interface language is not in OSX primary but in secondary language  (IB-3203)
